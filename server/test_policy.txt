@@ -1,0 +1,34 @@
+Life Insurance Policy Certificate
+
+Policy Name: MaxLife Term Plan Pro
+Policy Type: Term Life Insurance
+Policy Number: MLT-2026-00001234
+
+Policyholder: John Smith
+Age: 35 years
+Date of Issuance: March 1, 2026
+
+Sum Insured (Coverage): Rs. 50,00,000 (Fifty Lakhs)
+Premium Amount: Rs. 12,500 per year
+
+Policy Period: 20 years
+Policy Start: 01/03/2026
+Policy End: 01/03/2046
+
+Coverage Details:
+- Death benefit of Rs. 50 Lakhs to the nominee
+- Accidental death benefit of additional Rs. 25 Lakhs
+- Terminal illness coverage included
+- Tax benefits under Section 80C
+
+Exclusions:
+- Suicide within the first year of policy
+- Pre-existing conditions not disclosed
+- Death due to participation in hazardous activities
+- Death due to drug or alcohol abuse
+- War, terrorism, or nuclear events
+
+Nominee: Jane Smith (Spouse)
+Relation: Wife
+
+This is a simplified policy document for demonstration purposes.

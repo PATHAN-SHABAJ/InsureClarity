@@ -1,0 +1,56 @@
+
+========== TESTING: policy-1772131371555-513375676.pdf ==========
+Extracted length: 1377
+First 200 chars: Comprehensive Health Insurance Policy Insurance Company: SecureCare Insurance Ltd. Policy Number: HC-2026-984523 Policy Holder: Ravi Kumar Sum Insured: Rs. 25,00,000 per annum Policy Period: 01 Januar
+POLICY NAME: Comprehensive Health Insurance Policy
+COVERAGE: Rs. 25,00,000
+
+Key coverage includes:
+• In-patient hospitalization expenses up to the sum insured
+• ICU charges and nursing expenses covered
+• Pre-hospitalization expenses covered for 60 days
+• Post-h
+PREMIUM: Rs. 32,480 (Inclusive of GST)
+DURATION: 01 January 2026 – 31 December 2026
+EXCLUSIONS: • Cosmetic or plastic surgery unless medically necessary
+• Treatment arising from alcohol or drug abuse
+• Self-inflicted injuries or suicide attempts
+• Experimental or unproven treatments
+• War, nucle
+HOLDER: {"holderName":"","policyNumber":"HC-2026-984523","insuranceCompany":""}
+
+========== TESTING: policy-1772131499933-689347684.pdf ==========
+Extracted length: 355
+First 200 chars: General Insurance Policy Document
+
+Policy Type: General Insurance
+Document uploaded as a PDF file.
+
+Comprehensive coverage as stated in the document
+
+Premium Amount: As stated in the document
+Policy D
+POLICY NAME: General Insurance Policy Document
+COVERAGE: Key coverage includes:
+• Comprehensive coverage as stated in the document
+PREMIUM: Premium amount is specified in your policy document. Please check the original document for exact payment details.
+DURATION: Policy duration details are in your original document. Most policies run for 1 year from the date of purchase.
+EXCLUSIONS: Specific exclusions are listed in your policy document. Please review the original document for what is NOT covered.
+HOLDER: {"holderName":"","policyNumber":"","insuranceCompany":""}
+
+========== TESTING: policy-1772131558773-14553378.pdf ==========
+Extracted length: 2617
+First 200 chars: ADVANCED COMPREHENSIVE HEALTH INSURANCE POLICY Issued by: ApexCare Health Insurance Co. Ltd. Policy Number: AHI-IND-2026-90877654 Policyholder Name: Rahul Sharma Date of Birth: 14 March 1995 Address: 
+POLICY NAME: ADVANCED COMPREHENSIVE HEALTH INSURANCE POLICY
+COVERAGE: Rs. 25,00,000
+
+Key coverage includes:
+• In-patient hospitalization expenses including room rent up to single private AC room
+• ICU charges, surgeon fees, anesthetist fees, nursing charges, and operati
+PREMIUM: Rs. 32,480 (Inclusive of GST)
+DURATION: 01 January 2026 – 31 December 2026
+EXCLUSIONS: • Cosmetic or plastic surgery unless medically necessary
+• Treatment arising from alcohol or drug abuse
+• Self-inflicted injuries or suicide attempts
+• Experimental or unproven treatments not recogniz
+HOLDER: {"holderName":"","policyNumber":"AHI-IND-2026-90877654","insuranceCompany":""}
